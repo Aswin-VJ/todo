@@ -1,0 +1,212 @@
+/* Basic Reset & Layout */
+.app-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+}
+
+/* --- SIDEBARS --- */
+.sidebar {
+  padding: 20px;
+  background-color: #f5f7fa;
+  border-right: 1px solid #e0e0e0;
+  overflow-y: auto;
+  flex-shrink: 0;
+}
+
+.left-sidebar {
+  width: 250px;
+  border-right: 1px solid #ddd;
+}
+
+.right-sidebar {
+  width: 300px;
+  border-left: 1px solid #ddd;
+  background-color: #fff;
+}
+
+.sidebar h2 h3 {
+  color: #333;
+  margin-top: 0;
+}
+
+/* --- MAIN CONTENT --- */
+.main-content {
+  flex: 1;
+  padding: 20px 40px;
+  overflow-y: auto;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- LEFT SIDEBAR COMPONENTS --- */
+.nav-section {
+  margin-bottom: 30px;
+}
+
+.nav-btn {
+  width: 100%;
+  display: block;
+  text-align: left;
+  padding: 10px 15px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: #555;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+.nav-btn:hover {
+  background-color: #e6e9ed;
+}
+
+.nav-btn.active {
+  background-color: #e3f2fd;
+  color: #1976D2;
+  font-weight: 600;
+}
+
+.friend-requests {
+  background-color: #fff3e0;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #ffe0b2;
+}
+
+.friend-requests h3 {
+  font-size: 14px;
+  text-transform: uppercase;
+  color: #f57c00;
+  margin-bottom: 10px;
+}
+
+.friend-requests li {
+  font-size: 14px;
+  margin-bottom: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.friend-requests button {
+  background-color: #f57c00;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  align-self: flex-start;
+  font-size: 12px;
+}
+
+.friends-list-section h3 {
+  font-size: 14px;
+  text-transform: uppercase;
+  color: #777;
+  margin-bottom: 15px;
+}
+
+.friends-list {
+  list-style: none;
+  padding: 0;
+}
+
+.friends-list li {
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 6px;
+  color: #333;
+  transition: background 0.2s;
+  margin-bottom: 5px;
+}
+
+.friends-list li:hover {
+  background-color: #e6e9ed;
+}
+
+.friends-list li.active-friend {
+  background-color: #e3f2fd;
+  color: #1565C0;
+  font-weight: bold;
+}
+
+.empty-msg {
+  color: #999;
+  font-size: 14px;
+  font-style: italic;
+}
+
+/* --- MAIN CONTENT HEADER --- */
+.todo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.todo-header h1 {
+  font-size: 24px;
+  color: #2c3e50;
+  margin: 0;
+}
+
+.logout-btn {
+  background-color: #ff5252;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.logout-btn:hover {
+  background-color: #ff1744;
+}
+
+.add-section {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+
+.add-btn {
+  background-color: #2196F3;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  box-shadow: 0 2px 5px rgba(33, 150, 243, 0.3);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.add-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(33, 150, 243, 0.4);
+}
+
+.todo-list-wrapper {
+  flex: 1;
+}
+
+/* --- RIGHT SIDEBAR SPECIFICS --- */
+/* (Assuming Friends.jsx content will adapt, but we can style the container here if needed) */
+.friends-container {
+  margin-top: 0 !important;
+  /* Override Friends.css */
+  box-shadow: none !important;
+  padding: 0 !important;
+  background: transparent !important;
+}
